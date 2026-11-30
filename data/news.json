@@ -1,14 +1,104 @@
 {
-  "generated_at": "2026-11-29T10:38:14+00:00",
+  "generated_at": "2026-11-30T11:51:57+00:00",
   "window_days": 30,
   "items": [
     {
-      "title": "Global Privacy Assembly affirms AI agents must follow existing privacy law",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdDF1bzBRWGNXckFzSDAyU0gwN213andiSHNVZDd0Q0prT0swVWRMOVR1MElxZGNuQnZiUTNnaGtWenRxS2lZTkMxN09Ua2M5WF9FXzU0OXFPcklWMEU4dFB6UllzUDVxUGdRaHdLaEx3NmtJeVBWajRVUllOTlpfR1RoZER6c3hWN0dZWllyemdTVnQ0QkVaLUZCMjB0NzU1YXJnMTdiQm9rcngy?oc=5",
+      "title": "Two insurers in Macau hit by data breach amid Hong Kong wave",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMXotQjBOd09ad0h6NEw1MHltanRVazhQTktCenNjZ3FubExkVXR3bHZaQlEwOEo2ektXNVVqWG9NdlhiOHdyQVoyRUlrTnc3MUdXLTdxejFWQjdLN055dlF3c3VVQ2liZW16QTBjVFZUVFljSDFIVzBubEVwY1dLQk9QRFpjZ3AtaXBmd2phWHQ?oc=5",
+      "date": "2026-11-30",
+      "source": "Macau Business",
+      "summary": "Two insurers in Macau hit by data breach amid Hong Kong wave  Macau Business",
+      "jurisdiction": "hk",
+      "region": "APAC"
+    },
+    {
+      "title": "Telegram Faces Spanish Data Protection Investigation Under EU GDPR Compliance Rules",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWlNkd1BDNDhsSnJFeU1RT2M5UTYzbnlUTUtSM1RrYVRoekxXam1vcHd4MkRTVmh0Y1Y4TGF6Z3hyb3Y3WDNYaVkxczRiVkNHTjRlNFlxb25EV2tVNGtEbk9wS3RTMWduXzlyQUVZNXhmUE5NREppeFZRV1NaN2JieDlLeEp1VGRIZkpmaUJfaGUyeTlvazlIMzR2SHF0cC1pR2pObjJkMlg?oc=5",
+      "date": "2026-11-30",
+      "source": "CASRAI",
+      "summary": "Telegram Faces Spanish Data Protection Investigation Under EU GDPR Compliance Rules  CASRAI",
+      "jurisdiction": "eu",
+      "region": "EMEA"
+    },
+    {
+      "title": "Techi Tonic: Data privacy is knocking on every boardroom door as AI accelerates across the UAE",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeEEzTWt1YkhSM3B4MVIwTjd2QTBUSkd1UEhXZGhhVjhNSjc1SkdMQUc3YzEtQTVuOThXZUJ3UW1fWHR3SEEzckl1WmlNSmtncGdHMTlXV011cUM1ekNkTF9KOVRpMW02UUdSOHRXZGxnczFGOEJjX21oVURMbEdtWHd0XzFmRkx4SFNlWWRtNFZSQW5hSmhnaktRN2o3R0NCY09jdE16TDFUOGMxQzB6WHRVQ2RPQzBzTFZKOTdlVGUtVG9FNTBvcmZseTJSTlNKaXBZ0gHjAUFVX3lxTE5DeXMwMkpLYk1ZUHplQlZWaERwWktESkdwZlF0RURWSnhfVW5FcHBETGpWWm1XeGRVWS1UcUtOenRWVVBmZV9zMHluVklCNUhzMndZU1RkbjBNTm9RRUNMSmd2SzE3UERzck84TldoZ05qZ3lCaXQzeWtiR0NTLVdWOUo2Y2JrUDFZVXZnNklmVENKaG5WR0VOT1FNQzRrQXowajkxRWpOYWQzbXdHTGtpYVRIczJGX0FQck1FNWpzdmU2eG00Ym53b2JLZUgzakVRb0h5OGRYLU9FZUJ3QTdaZTlJ?oc=5",
+      "date": "2026-11-30",
+      "source": "Gulf News",
+      "summary": "Techi Tonic: Data privacy is knocking on every boardroom door as AI accelerates across the UAE  Gulf News",
+      "jurisdiction": "ae",
+      "region": "EMEA"
+    },
+    {
+      "title": "2B Innovations Urges DPDP Compliance Ahead of India's 13 May 2027 Deadline",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ2JITm1sdVhqQVVZUFdNRF92N3Y2NnhxZURXMzdpTG1mZ0hTSmExa1JrZHJpNmdjaGFJcXIzaS1WWWFyYzB3U2FOb3FWakdHYmRzNThMTHNmZE1TQnhIWDhxWGRZUmRqdVV6RThMSDdfU0FrY2l6eXhPU3dQeGFwLWVWLVVPNDJGWmp2UGNxQ2NyTGgtaFNoa0otOURIUDJlajlZQWNPS0lVbldiTENTeVFLSnFaRVE?oc=5",
+      "date": "2026-11-30",
+      "source": "Issuewire",
+      "summary": "2B Innovations Urges DPDP Compliance Ahead of India's 13 May 2027 Deadline  Issuewire",
+      "jurisdiction": "ae",
+      "region": "EMEA"
+    },
+    {
+      "title": "Côte d’Ivoire and Morocco strengthen cooperation on personal data protection",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeURrSVRCYWYtRFB4RU1pNjlhMWF0c0g2SXR2YWdFOVFZbmpkYzNITm1yUmZYODJGcHVVX1YwRm12cG9nNC1WbW91bmVTX2luTzM5dmdsbmxzTTZoRFlJZGR5ODYtYy1KV1k2NzlKZk50RzdYRnN0RDJ5cWpnd0VtSXVEMEUtODhNZkl1VDE5RDN2RmZDa1pORjJrZlVpbHdmV3VULVYzUVBnWk5CYWxsRDVDSVM?oc=5",
+      "date": "2026-11-30",
+      "source": "Tech Review Africa",
+      "summary": "Côte d’Ivoire and Morocco strengthen cooperation on personal data protection  Tech Review Africa",
+      "jurisdiction": "ma",
+      "region": "EMEA"
+    },
+    {
+      "title": "A GDPR-ready processor still has work to do for India’s DPDP Act",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOGRVTUc0alRIQk5PaUl5NWs4ODF2cFJTNjEwWERyRGRkdWlOTlB1X29XX0JtTkdyWTdueUNZTmhsYzM1aXdWeDVUU0VxRWIwenZ6NU9sQkt3cTRGb0EyX25udlFyNnFFOWI4aE1PYnNUdTJNT0J1NUFoV1MtNnRCNXkxejNNWHNqQ0czVEJ5OGloVTg1NWdBMVJoNndCRHBpMjVfUUxR?oc=5",
       "date": "2026-11-29",
-      "source": "Superpower Daily",
-      "summary": "Global Privacy Assembly affirms AI agents must follow existing privacy law  Superpower Daily",
-      "jurisdiction": "uk",
+      "source": "Cybersecurity Insiders",
+      "summary": "A GDPR-ready processor still has work to do for India’s DPDP Act  Cybersecurity Insiders",
+      "jurisdiction": "in",
+      "region": "APAC"
+    },
+    {
+      "title": "South Korea confirms data breach affecting 113,855 postal customers",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObzdTUnlkekNodkNKWnVuVlpLcnVLZXB1eTBJdkVhLXJ1NlFteHVJY08tbGF6VGdkMTU4aVZIVWxKOF9wakljVTJpbm83NDBTY3djeU04VzFHQ2ZpM2lnVTg5eWNrSnFWc2NvaDB6M1ZpdmRyT0VWTkowWnQyVzBZR3U2bndiaGkyVk4wWF9rYjEtUHlzX2hUcUU1ajhiZDhmRlUwTHVyc2h6enRiZUlGUGVDVDEwdVNuYlA1SDFPT3k?oc=5",
+      "date": "2026-11-29",
+      "source": "NewsBreak: Local News & Alerts",
+      "summary": "South Korea confirms data breach affecting 113,855 postal customers  NewsBreak: Local News & Alerts",
+      "jurisdiction": "kr",
+      "region": "APAC"
+    },
+    {
+      "title": "AI Privacy Compliance Switzerland: Owner's Guide",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQjNWWHVEVzNzak82QjJtVmdHN2x4RUc1eTE0V05TRXJFY3diTG9tQVdmRVVQQUJYM2tvNmF1VXFyYktYY2taYmVpX2VPR3B5S0FMZGRPNTJ2MHIxZ1VRX0dxeGdVNjM4V3F4ZVRWdUM0S0VMWnpmaFMxbEZ5SU92SVFlX3dGemFMR0VRWGlVTlA1dw?oc=5",
+      "date": "2026-11-29",
+      "source": "Global Advisory Experts",
+      "summary": "AI Privacy Compliance Switzerland: Owner's Guide  Global Advisory Experts",
+      "jurisdiction": "ch",
+      "region": "EMEA"
+    },
+    {
+      "title": "How to Report a Data Breach in Nigeria Online: a founder's 72-hour plan",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWjVkQVNNQ2NWV3d5dE9UNDV4UWg3OG1fcEtDZTZOX19UTGZZdkZKbld0YjloNGFucE1DTXROLWZkVllVZng1TnQwRHV5YU1CcnNzSldKUzFyazBLVzZFckIzbkxQNGlXUndlT3NmSzJ5Yzh1SVpSTmVRcDZTTW40MjJIeGJDdUgyRmVrdG41a19yQzFNTUpQYi1ELVI0dFU?oc=5",
+      "date": "2026-11-29",
+      "source": "Global Advisory Experts",
+      "summary": "How to Report a Data Breach in Nigeria Online: a founder's 72-hour plan  Global Advisory Experts",
+      "jurisdiction": "ng",
+      "region": "EMEA"
+    },
+    {
+      "title": "NDPC DPO Roundtable Lagos: Fostering Data Protection Compliance",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdXdub3drdjRiLTJnX0xZX0FtUmg5MExBZUlSelowMkJuREVrdDdONjZnbHVVc0tWZGF2eVJubk85dDFxSmNnT2tpdmYzZXJBRmtGX0RsUDJoeXBKUnh5NUJEbmNkaWhvNS1OUVMxSkdybzctcl9NdVFPaUtoSWdQb2NCNm53ZnM1X0hILWNub0RIZnNqWXRTd2VRMUhxNl9ZR1VGLUswenA2ald3RFJHLXA4dHVidW8?oc=5",
+      "date": "2026-11-29",
+      "source": "Wansom AI",
+      "summary": "NDPC DPO Roundtable Lagos: Fostering Data Protection Compliance  Wansom AI",
+      "jurisdiction": "ng",
+      "region": "EMEA"
+    },
+    {
+      "title": "Your Face For A SIM Card? ICASA’s Biometric Verification Proposal",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdjVZblRfc0xMcU9Qd2xydjRyaFFmcThLZW1HT1NfSHZ6Zlp4ejY0eXdJWEZFdzFCZlctS21JSFVfa2J1c3FQckNRVmc0ZGZxdHVta1ZtcjdGcmRQN0R3TGtRRkZIcXJMb3lHY2dTNmtzajBmRUZ4dmYzeGJqRzFaRW5IbDN1b01MRW1XWEl3S0cxUV9VcmdNT1Y4bEctS2U2Q09YYmNHWjl1NU14bFFrdjAxSXNSSE5YLTZWLVZ3Y0JRMVZGN0lURFYxSzJyN0plTVIwalNYODJ5MnhRZTRB?oc=5",
+      "date": "2026-11-29",
+      "source": "Legal 500",
+      "summary": "Your Face For A SIM Card? ICASA’s Biometric Verification Proposal  Legal 500",
+      "jurisdiction": "za",
       "region": "EMEA"
     },
     {
@@ -27,6 +117,15 @@
       "source": "PPC Land",
       "summary": "Korea's PIPC and Brazil's ANPD agree to share information on privacy probes  PPC Land",
       "jurisdiction": "kr",
+      "region": "APAC"
+    },
+    {
+      "title": "Hong Kong’s SmartPLAY data breach potentially exposes 90K users",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMkxoa0VHenFySlNKQTljQXVNTnhUdTNzMWV3UEdlTWhTdzNwOW5GNnd3VzZZcnYyOS1GdllaM05lN2Vwd0UxV3NCbUdfWnl4WnlmVEtxTFVGbVNBSXR2bXFmaFd3NHo2akxCaU9TTFZIdmdRazNwcVFHdkptNmFBdjkzbXdwRGF1REFRX3ZHT01MTWM?oc=5",
+      "date": "2026-11-28",
+      "source": "Beinsure",
+      "summary": "Hong Kong’s SmartPLAY data breach potentially exposes 90K users  Beinsure",
+      "jurisdiction": "hk",
       "region": "APAC"
     },
     {
@@ -67,7 +166,7 @@
     },
     {
       "title": "Data protection: Government plans review of Data Protection Act to strengthen privacy safeguards.",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wekc3a3pRRzl0Qy1WWkM2RllLZUJOdWw0RElXaXZzcERvNndxSl92U3AtdFBmY1NkV21TRkU2MHFwR1V5Q2VWWElLWXpRZnhDUWI3N0xNTTFDTUdIaDJnVVUtcmrSAVxBVV95cUxQb3RHN0xjeUFwZFQtc2NXY3JxTWZqb3BxWlJzeDFyaWd5OTctdmJ6QllKMWpJX29zSV9JRlhPYU8yWjdMaTluZnFNQ3loaVFLSC1XY3M5N2EwN2IyWQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvdEc3TGN5QXBkVC1zY1djcnFNZmpvcHFaUnN4MXJpZ3k5Ny12YnpCWUoxaklfb3NJX0lGWE9hTzJaN0xpOW5mcU1DeWhpUUtILVdjczk3YTA3YjJZ0gFcQVVfeXFMUG90RzdMY3lBcGRULXNjV2NycU1mam9wcVpSc3gxcmlneTk3LXZiekJZSjFqSV9vc0lfSUZYT2FPMlo3TGk5bmZxTUN5aGlRS0gtV2NzOTdhMDdiMlk?oc=5",
       "date": "2026-11-28",
       "source": "Modern Ghana",
       "summary": "Data protection: Government plans review of Data Protection Act to strengthen privacy safeguards.  Modern Ghana",
@@ -138,29 +237,11 @@
       "region": "EMEA"
     },
     {
-      "title": "Kenya probes 740GB eCitizen data breach claim",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeFpzeUJieDd1bEZKeXFzS2F1eDUzWVlzMDJ4aC1RejJTamxwM0ZTMVU4V2VlQ19fNjU3NW9FY3EzSDVFbW1PY1FINTdIalh3VDZVSTJuSmJlemk2RXJqWWYwRmJwTUZRTWxsM0h3dzBEU250Mk93YVpJdmNGOF9TalpKRWY1RmxpV1JlQg?oc=5",
+      "title": "Data Commissioner Outlines Steps Companies Must Take When Kenyans' Personal Data Is Exposed",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZjlBd0sxekFjSjAzY21COFhBLXc2OEZSSDAtenlCZzBFRUU4M2R4RDVKNFgwcjViRzJ1bFdEVXJneDRIMTEtN2NUQV9IM3Y3ZjVZQlg1R2ZmMFRFdjFibmh4cVVFc2hqMGgycWcyYmk5T19raHEteThWanZKNnZ2WU5rQkVTemdiNEhad2JkWFdQOHJpUTlSMlhKanlsVER3dktFM1NDOHlNdDJXTEJtSTNn?oc=5",
       "date": "2026-11-27",
-      "source": "Biometric Update",
-      "summary": "Kenya probes 740GB eCitizen data breach claim  Biometric Update",
-      "jurisdiction": "ke",
-      "region": "EMEA"
-    },
-    {
-      "title": "Kenya's privacy regulator says AI agents need human approval before paying",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVF9qd0M0X2VBYUd6VEJzNzZONG1xdjNGQ3Vzc2VUV3pQZEFiWjg0Y29lQ3ppSy1XVDJwZURGVENZOTVnaGtlWlM2VGxNXzRUVWZfbzJQUGRiWWZBTmxDNUtvZS1jUmlycEZhU0MtdFV4OGx4Vnd0TjZqZ2Z2bnJpbHhxOXRiaXB1LXBOajVaMXhLUmN1V0E?oc=5",
-      "date": "2026-11-27",
-      "source": "PPC Land",
-      "summary": "Kenya's privacy regulator says AI agents need human approval before paying  PPC Land",
-      "jurisdiction": "ke",
-      "region": "EMEA"
-    },
-    {
-      "title": "Kenyan Churches push back against livestreaming consent rules as they defend recording of worship services",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcDBHZTBOUWNGLU1WZ3ZWdm82VUVKTjJsOWU1N3F3OGVUbW94Y2RLNGhMaDZsRlhoenVDYkJfRFZVdUFJWlN1eksyUEtuRER6TEgya1dBZVRFS1VsQ1dWclczZ1JiazQtckZ0dHlDcGxrNl9nY2RJOUJ5RkhUVDVZWDFTZWhVRzVaMklQblo5T3NKMzg?oc=5",
-      "date": "2026-11-27",
-      "source": "www.christiandaily.com",
-      "summary": "Kenyan Churches push back against livestreaming consent rules as they defend recording of worship services  www.christiandaily.com",
+      "source": "Kenyans.co.ke",
+      "summary": "Data Commissioner Outlines Steps Companies Must Take When Kenyans' Personal Data Is Exposed  Kenyans.co.ke",
       "jurisdiction": "ke",
       "region": "EMEA"
     },
@@ -174,6 +255,15 @@
       "region": "EMEA"
     },
     {
+      "title": "Sam George says Ghana's 2012 data protection law will be reviewed",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42ZnJHa1pKcERuNjdsdU5kNy00YTVrWEhCWGhub0JmUHBha1VJenlLVk5wYzJNTG9ueXBEQ0I5Vkk4aUkzaVU2ZEJGaDk1Z1hGa1k0bTVCNUZ4N05KeUE?oc=5",
+      "date": "2026-11-27",
+      "source": "3News",
+      "summary": "Sam George says Ghana's 2012 data protection law will be reviewed  3News",
+      "jurisdiction": "gh",
+      "region": "EMEA"
+    },
+    {
       "title": "Ministries, state agencies risk sanctions for data privacy breaches – Sam George",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMFpkRVU4OUxzaGVFWmh4MFd4blg4bW9Oa0I4NmV1SENtOE9rWElYSnIxelZxbHM1OGlCajh5aWpPMWVOTUJoc3gyMWtVZ3FQQld5N1BsT1ZxVVE3b3lsa0t2dm5nM0VxYUVGV2lEZDNOcEgtWDh6VzdSdTRNaUhrRnVVYXNxLWZuMnE0VHdlX3JENlZtZFpEYXRid9IBmgFBVV95cUxQU1FWRkkyTWE1N0RBMmNIZmUzNmtaZTFTVEU5aE0tSm5XZE4wNzJEeEVlV0x5TVA5eDFsRWcxc3lwclVqVm1reWdrTm1UWGk4Z25CWHNUWFFlc0xmeDRudGI4MjlNSTFCTDZwNDZ1Wjc3MC1wSVJ2YUtNbVJVYzVaWEJqOVR4d0pmMVR1UjN3bjAwejlHVWZYNExB?oc=5",
       "date": "2026-11-27",
@@ -183,20 +273,11 @@
       "region": "EMEA"
     },
     {
-      "title": "DPC intensifies efforts to strengthen data privacy enforcement – Executive Director",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZXM5UWRnOXluZm9feFVIdVdySmc5aGx6TUMzNFNMOG5sX19kd2ZhYnVSOW1nTUtKMjN2SVpnUnBveGh3SG9wcjAwZW9Zb1RyNFZrakRwcVlrdkxCdXE5bjdfX3dBajN0d1kzaEV6cDVfbE9WSlZqX19hY0xfZm1HOUN1UjgzT3NGYlJiSDdURGttc1pJOUd1WHNPUdIBmwFBVV95cUxPZXM5UWRnOXluZm9feFVIdVdySmc5aGx6TUMzNFNMOG5sX19kd2ZhYnVSOW1nTUtKMjN2SVpnUnBveGh3SG9wcjAwZW9Zb1RyNFZrakRwcVlrdkxCdXE5bjdfX3dBajN0d1kzaEV6cDVfbE9WSlZqX19hY0xfZm1HOUN1UjgzT3NGYlJiSDdURGttc1pJOUd1WHNPUQ?oc=5",
+      "title": "Government moves to review Data Protection Act",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVUtrUDZtOTFqN2lJUk5sbVdJSnREc0p0ZnhGV2pGeGhja0JpenBZR0oxeUZidHVZUF84QThucVdwbW90WXpLNGpieFJWQ0dLZ3JOSXdRZ1gyNzI5SmpRZHZoY3lUN0RGYjNlRnRjemJTWDRTNWIyVllia0xMbVBOMQ?oc=5",
       "date": "2026-11-27",
-      "source": "Modern Ghana",
-      "summary": "DPC intensifies efforts to strengthen data privacy enforcement – Executive Director  Modern Ghana",
-      "jurisdiction": "gh",
-      "region": "EMEA"
-    },
-    {
-      "title": "Sam George says Ghana's 2012 data protection law will be reviewed",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42ZnJHa1pKcERuNjdsdU5kNy00YTVrWEhCWGhub0JmUHBha1VJenlLVk5wYzJNTG9ueXBEQ0I5Vkk4aUkzaVU2ZEJGaDk1Z1hGa1k0bTVCNUZ4N05KeUE?oc=5",
-      "date": "2026-11-27",
-      "source": "3News",
-      "summary": "Sam George says Ghana's 2012 data protection law will be reviewed  3News",
+      "source": "MyJoyOnline",
+      "summary": "Government moves to review Data Protection Act  MyJoyOnline",
       "jurisdiction": "gh",
       "region": "EMEA"
     },
@@ -216,15 +297,6 @@
       "source": "India Briefing",
       "summary": "The Right to Erasure: A New Test for Corporate Data Governance in the DPDP Era  India Briefing",
       "jurisdiction": "in",
-      "region": "APAC"
-    },
-    {
-      "title": "Law firm Rajah & Tann fined for data breach; personal info of over 100,000 people stolen",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVGdhclhDcEJGRkpsUVNOcWpuRWdvUEZteGk3UjBoZnlkcFVnY2ViQnJ0aXBMRGxieHdJcTdiS0JBWmM1RjFETElEYkFUaFNzZDQzWXpZZTZ5NU80LXZ5QXdMMWplQ2dMY3dhUm5WaHd0UFZCTHRZOUduQVlnSHhJSnpXTm1VcVB6Z21ENjk0LThQTjZyNzZfMjlMbEtTU0FsN2tIUk0ta3dOS3lJaEREZlVYZmZSVDNPUjhRdWVzLWQ4X3ZBbnRtWXNB?oc=5",
-      "date": "2026-11-26",
-      "source": "The Straits Times",
-      "summary": "Law firm Rajah & Tann fined for data breach; personal info of over 100,000 people stolen  The Straits Times",
-      "jurisdiction": "sg",
       "region": "APAC"
     },
     {
@@ -282,21 +354,12 @@
       "region": "EMEA"
     },
     {
-      "title": "SA Home Loans hit by second data breach",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWWZlTk1oTEg2blY2NUpSRnAwSGhxVENTV3R3V3A4U3FGLWZwQ1JIbnVMbGVCXzRvVVI1X1ktT0F3Zm9DTGdkWE40MDdCdDlOZ2JSLTJKaFVUSHBmc29iUlVWaHJYVjFrVmI1aGRyckg0TXRjbXRScm5fWENTSUYxRm5rekpJdmg1SXhWYjlSNzFKQQ?oc=5",
+      "title": "Churches Reject Consent Rules as Privacy Nominee Floats Camera-Free Zones",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMVNzal9uRmxSMHZ4Q0l1LXRTNGY1SE1hSDhQR3ZVSmNkVDRleDdRRURuSUtIcDVlSV9YdGhDV0g5UXJNUk9KeXJlNW1GeUZzV1FEV3Zod01icTYzQTd5UXhrQjN5NHhrYThwY25PM2tWenNrRW9NNGgwWk9uTllUS204Y0RvUmFsdzJNOTNGNnd2SkVCUGlYTV9DWGxKRTlWb3E2X0FlaEVTeHM?oc=5",
       "date": "2026-11-26",
-      "source": "ITWeb",
-      "summary": "SA Home Loans hit by second data breach  ITWeb",
-      "jurisdiction": "za",
-      "region": "EMEA"
-    },
-    {
-      "title": "Weak data privacy threatens press freedom and democratic participation – MFWA",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdUZLczNVR2ZGV0xqYUNTbHdRUHcxV3BtUlpWdDJqcWdJSFRteG1GWnJxdzNPQkpwdTgzQXota1pQd1FmZXBmWl8zR2JhS1V5UTR5dWQ3VmlycGx3LWd6Sk9QR3oyM1NLR0pUR3JrUC1Zd3o5MVhqU1pyR2FuRE4ydWd6Y2IxV0w4bUpGQkJiMm5UaGR3MjhOUnphQdIBmwFBVV95cUxOdUZLczNVR2ZGV0xqYUNTbHdRUHcxV3BtUlpWdDJqcWdJSFRteG1GWnJxdzNPQkpwdTgzQXota1pQd1FmZXBmWl8zR2JhS1V5UTR5dWQ3VmlycGx3LWd6Sk9QR3oyM1NLR0pUR3JrUC1Zd3o5MVhqU1pyR2FuRE4ydWd6Y2IxV0w4bUpGQkJiMm5UaGR3MjhOUnphQQ?oc=5",
-      "date": "2026-11-26",
-      "source": "Modern Ghana",
-      "summary": "Weak data privacy threatens press freedom and democratic participation – MFWA  Modern Ghana",
-      "jurisdiction": "gh",
+      "source": "https://streamlinefeed.co.ke/",
+      "summary": "Churches Reject Consent Rules as Privacy Nominee Floats Camera-Free Zones  https://streamlinefeed.co.ke/",
+      "jurisdiction": "ke",
       "region": "EMEA"
     },
     {
@@ -318,20 +381,29 @@
       "region": "APAC"
     },
     {
+      "title": "Korea's privacy watchdog to inspect Financial Security Institute after data breach",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON2ZWOVMwdUkyM0Q3WGVfZzlDU2hQMzE1V2pyVW9DMkhLbXVtZlpKZFc5cVVqMkdSMFJLcGRNei1oVGgtdlhJQk9pRXppOXdOZVg4cFJOb21LWWdacGp4R29KLVlZQ2oySEZEX3VvOXBMdGl1a19ObjZpT1FWOG1rbtIBlAFBVV95cUxOLTlWVUE5VTBMNTVoS29DWkZ6V0xPNS1zeTd3enFFLWJpZGtIVnQ5TTUyYWozLVo3SEJlQnVEZnNfZERyMDRGLVNmV3hKSXBTNXFLdzdqRUF4aTNlNG9qeS15Y0hrdkZqbkVuU0hwSTRnc2Y3alN1d1RPeEdrdVlBeE1VdDdHNG5qSGxuZ2hzdDRLVUtu?oc=5",
+      "date": "2026-11-25",
+      "source": "Chosunbiz",
+      "summary": "Korea's privacy watchdog to inspect Financial Security Institute after data breach  Chosunbiz",
+      "jurisdiction": "kr",
+      "region": "APAC"
+    },
+    {
+      "title": "Dementia Singapore Data Breach Highlights Third Party Vendor Cybersecurity Risks",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWTRBZ1NZdi1GLXVlZ19JSlNSSmpSMkJjdFBZaWctRzRzSzBvRTNMMVBmNG9RdDdLWFdSdXBrWno0ZHlLam12STk2bzVSLTU3Wmd3QlRmRWpmYlM5M2NWaVl0Qm1wVTFrbG5GcXFCaWJxTVJreFYtOG1GaEFNejNYd2oyc2tRMHQ5blZ2aXN4VldzdkNyMHh4elRIbmJRSkJQa19pY3Q5M21IQWxQR3BKanpOaHZtQi04NGpaUEVpZVY2YTg?oc=5",
+      "date": "2026-11-25",
+      "source": "BusinessToday Malaysia",
+      "summary": "Dementia Singapore Data Breach Highlights Third Party Vendor Cybersecurity Risks  BusinessToday Malaysia",
+      "jurisdiction": "sg",
+      "region": "APAC"
+    },
+    {
       "title": "UK ICO Warns Agentic AI Developers Over Data Protection",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jRWxGTk1BUWZwWUlXZ19tYVIxYUZzVVJOYnE0ZFY0NFoxckVkU2QtWWo1S3ZHZEloOExrRlktZDUxOUpVbm5LVGJvMHdpRXlkaEpycHR0cFdZcWJIdHIwalhXUjFSOVNvN1ItRHdVZF9yd2UxbVJfNGc5N2xUZw?oc=5",
       "date": "2026-11-25",
       "source": "Affiverse",
       "summary": "UK ICO Warns Agentic AI Developers Over Data Protection  Affiverse",
-      "jurisdiction": "uk",
-      "region": "EMEA"
-    },
-    {
-      "title": "Developers creating agentic AI services for consumers reminded to meet their data protection responsibilities",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPLWRfdjM4VzRLd3R1UENxVmtGeUdzTW9OeGdmSjBJeVU0MEgzTURmbXhST0xVcGVrdC14WmtZVVVLQUlCYlJjN0ZVaUxfbk5tLWlhbmdtZXRrSWN6YUplZ3llRXcyREhVNjdmQVgtZ3pPckNEaFlOWHVWWEczcHRKaFdIT053ajJNSUYtVXIxYXlNRkN5MWZRcDc2bzhGeWYyenBMbkljdExlRFlCLWtVQlQwclhnSTJBcE5iTEZabVZlUFVVUU9aN2RtQWJtR2UwSlR5XzZJbWVZZ2k2LXhGMmg5Q0JiQ3FjMnBZcHJXcHhpN2RnT3E3Tmh6Ml9KZHFBVGlDX0p2SQ?oc=5",
-      "date": "2026-11-25",
-      "source": "Wired Gov",
-      "summary": "Developers creating agentic AI services for consumers reminded to meet their data protection responsibilities  Wired Gov",
       "jurisdiction": "uk",
       "region": "EMEA"
     },
@@ -354,15 +426,6 @@
       "region": "EMEA"
     },
     {
-      "title": "Kenya and EU conclude talks on mutual data adequacy",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kZEpHbXY2c1lkVFdqLVYzRmxhSVcxV3JyUUtaR3lFZDY3M2Y2c2NPMVVWSjhyQmZKeGV3WHNHcnBPRjBrUmpldDJhYlB1R3NkRmoxaXRMSkZDcy12X3c?oc=5",
-      "date": "2026-11-25",
-      "source": "tech dot africa",
-      "summary": "Kenya and EU conclude talks on mutual data adequacy  tech dot africa",
-      "jurisdiction": "ke",
-      "region": "EMEA"
-    },
-    {
       "title": "Acteurs du secteur de la livraison : comment définir les responsabilités au regard du RGPD ?",
       "url": "https://www.cnil.fr/fr/acteurs-secteur-livraison-responsabilites",
       "date": "2026-11-24",
@@ -370,6 +433,15 @@
       "summary": "Dans le cadre de leurs activités, les professionnels de la livraison sont amenés à traiter des données personnelles. Dans la plupart des cas, la CNIL considère que le transporteur est responsable de traitement, mais ce n’est pas systématique. Comment clarifier les rôles de chacun&nbsp;?",
       "jurisdiction": "eu",
       "region": "EMEA"
+    },
+    {
+      "title": "A personal data breach prompted Korea Electric Power (KEP) to suspend affected services.",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd2xhZWw1RTd5VlNjQUhEUWR6WnNreE9vd0FFRjdNUEx5MlhHaTRpQ05pNHFVVzNSVEJ5NEFjVlNFeWJ0dC1TY05OSE5FTEEwZHRrYlN3bkk4dHJHaG0zUTc1Q2JBVmFLYUtnUUk2SnAyQkNVWUUtbEZ6VDFUZ3ZWZkQwM3F5LWIzZUVMMHVaT1IxWEwxUlQ4aUZmVFVYVjEweHJyUmZNbllKdE14MHA1QVRCY1M0MnBWUjdYcw?oc=5",
+      "date": "2026-11-24",
+      "source": "Stock Titan",
+      "summary": "A personal data breach prompted Korea Electric Power (KEP) to suspend affected services.  Stock Titan",
+      "jurisdiction": "kr",
+      "region": "APAC"
     },
     {
       "title": "Hong Kong privacy watchdog urges stronger cybersecurity measures amid surge in cyberattacks",
@@ -390,12 +462,12 @@
       "region": "APAC"
     },
     {
-      "title": "Alberta to begin search for new privacy commissioner as UCP deny contract renewal",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNdzlhNWZndFoySktXRWtCdjExQ0ItU3JMTDIyWFpxRHdfbkFSdXJRTXB1V2NyWmpxbW04b3pWT29VUnNqU3piZnBsZVlxYzQyRi1sN2RvVTk2b0tNdmhSeWlYbmtQU3BndzNhZWhOUEpLckhxOTAzSlJibk92OHRwMGViR3ZUWXdfN2ktWnpCZ2FzcW01SkY0YVlaTjZKVXRueTFxYXlyOVRjd0dxN01kYktjd0l3YTdJZUM2eVlSVXFwMXp2ZEh5WDNkWmZ1UWN6WndocU5HRENLSndGVFcxR3c0WXVLcU9ENHVac1VRNXk3T3hIdVFaYkZENEpQWnRBU3pLallaSQ?oc=5",
+      "title": "Let's talk: which privacy laws apply to my business size, and what is my actual risk?",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZFFFb2w5YTVFa1dxZXBjSXNoUTVCdjk2UlZVMEp6QmJHWWMyTjRndkMxVVlSejh0NTJSV0FMYkwwdWhSdXRHTmRpRnFTRno3MDRiamVpV25YRmVxdlpUWXMyRG1yMmZjcmh0cTMzTmt1ZkpNZ0V2U09iaVFZT0F0Z1BSdnBZMWFrclpMc2ZVWllFYU1uNS1YZUZfQmlrRDIzNllXaDlyMmJDQUtmbjVMWjVrRmdIcF81X3pNYTNHTkFXV0o0bDhkNEdjU2VVN1dBTjZFYjVqUTlMaGVEdU1NRw?oc=5",
       "date": "2026-11-24",
-      "source": "thecanadianpressnews.ca",
-      "summary": "Alberta to begin search for new privacy commissioner as UCP deny contract renewal  thecanadianpressnews.ca",
-      "jurisdiction": "nz",
+      "source": "Dynamic Business",
+      "summary": "Let's talk: which privacy laws apply to my business size, and what is my actual risk?  Dynamic Business",
+      "jurisdiction": "au",
       "region": "APAC"
     },
     {
@@ -404,15 +476,6 @@
       "date": "2026-11-24",
       "source": "Business and Human Rights Centre",
       "summary": "Complaints under the General Data Protection Regulation (GDPR)  Business and Human Rights Centre",
-      "jurisdiction": "eu",
-      "region": "EMEA"
-    },
-    {
-      "title": "Advocate General Issues Opinion on Dynamic IP Addresses and GDPR Compensation Claims",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPLUZrZDRjekI0cW42V1EzaDM3bzBMaGdjV092d2gzWVBvOU1hZzd6V0xaSUV4WWt2Q1E2aUVNVXZobXRzSi1Ib29saHRFX002TTZtWVExaXgtWERMT3JneEFZUXloejE4eEFaODQxVXRKajlUNi1VUlhTZ2lWR3BIY2xpTGpHT2pQcGROR1pTTURhQ204bmc1UHF4NllKWlFjaUlmcHZRTnNmNmZPY01zZXhCdFZ1TXNMMGFndWpsd0lnWlZLLXFob1VqZGRGaXBLTHZnZmE4dldaUQ?oc=5",
-      "date": "2026-11-24",
-      "source": "Hunton Andrews Kurth LLP",
-      "summary": "Advocate General Issues Opinion on Dynamic IP Addresses and GDPR Compensation Claims  Hunton Andrews Kurth LLP",
       "jurisdiction": "eu",
       "region": "EMEA"
     },
@@ -432,6 +495,15 @@
       "source": "Legal 500",
       "summary": "Two-Minute Recap Data Protection Law Matters Around The Globe  Legal 500",
       "jurisdiction": "tr",
+      "region": "EMEA"
+    },
+    {
+      "title": "Kenyan churches’ livestreaming disclaimers violate the Data Protection Act",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTXBHTHpCRm0zTFBoTmFHbjBLX1RBUWE1eTdvTUkyQ3RhSWYwQTNJTGxjWUtOTTg0MGlGMVdoMHE4WTJscUx1RklQTjhPNU9CS3BOUk93T1RNYlhzV3VOVTczNjYtVnd5c2x2Z3hQLTE3cDRFRHdZelBOblZLQ3lvcWg3bHdLLUJVSjdZc0tEci1mNXRNLVAzcWhaSFFMVUZNUGxJbTlDc0lEaTA?oc=5",
+      "date": "2026-11-24",
+      "source": "HapaKenya -",
+      "summary": "Kenyan churches’ livestreaming disclaimers violate the Data Protection Act  HapaKenya -",
+      "jurisdiction": "ke",
       "region": "EMEA"
     },
     {
@@ -471,15 +543,6 @@
       "region": "APAC"
     },
     {
-      "title": "KEPCO discloses breach affecting about 1.5 million people as privacy regulator opens investigation",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5rOS1wTVhkVXNtb2VFdXhrOTVIVGc2anI2Q3NVQXRBc3VZMU9LWnhMeDg2a1ctOXJ5QW10QXN4Z0RUOFlX?oc=5",
-      "date": "2026-11-23",
-      "source": "Digg",
-      "summary": "KEPCO discloses breach affecting about 1.5 million people as privacy regulator opens investigation  Digg",
-      "jurisdiction": "kr",
-      "region": "APAC"
-    },
-    {
       "title": "PDPA Data Breach Notification Obligation 2026",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ1dFYW9leXdtb2I3SXNIZWNFODVaeHlZVzFCeXY5emlFbndNOHd6SHg5Y0pjeGNvLS16UzFVREdBekVKc05aYjA5a1RZNHp4bEFLeGx0SGlXZWxjemVwQXJCVEd2SlJTd25uMko3UDRpaDRyVk5hc2lveWZRR084dXpjZEJkUUI2QjFMT2hPb3RLc0w5Y1pNT3R3?oc=5",
       "date": "2026-11-23",
@@ -498,6 +561,15 @@
       "region": "APAC"
     },
     {
+      "title": "Alberta to begin search for new privacy commissioner as UCP deny contract renewal",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR19ZeXMwUTFpWHREVVNlaDhqSnU5U2hCMjBRYngydHNfZU5nOUNWUUl1amhVMVNIanU2Zmh5ZmdQc1FYTFFGZmFZbWV5SERKVTFhU1c1MnM1ckM0RWpSTDN1SV9Lc0t3LUZiVlRJUm9wZkJqWWltZ05hUUxhSGZIZDhSUVA5cndJblE?oc=5",
+      "date": "2026-11-23",
+      "source": "Yahoo News Canada",
+      "summary": "Alberta to begin search for new privacy commissioner as UCP deny contract renewal  Yahoo News Canada",
+      "jurisdiction": "nz",
+      "region": "APAC"
+    },
+    {
       "title": "Alberta UCP MLAs vote to begin search for new information and privacy commissioner",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zaTFSYkdBVGZudmFMUUE3SVpvaVlISVpBbFdxZGhBUXdDNkhyRzhNWnZ3TFNHUmNXclpIYTRtYm9YRTFwSXZBSzBjbVlTeEZkZ09fWXcxeHRMVTZScGVIaThvY1lFaE85NUdwLXQ3SVlMcmhnWXE4?oc=5",
       "date": "2026-11-23",
@@ -507,39 +579,12 @@
       "region": "APAC"
     },
     {
-      "title": "Indonesia Data Breach Notification: The 72-Hour PDP Law Rule for Business",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUXZPejRnR3FzTHNpTUIycnlKb05QYkpKLTVtN3hMWDFGNTRVN0dnUEFrR3ppelQwaGNoMmoyaTBQd1o4VHV6cWJQdUlJWjdLS2QwcHZmV25wc0ZLTU9XZEZ3NUdDbFdTci1Qcm1wT25GbWgzM1FrX3VieFE0ZHZiRFZLZFF3djZtcy1heERudXVnWHc5ZXl0b1NR?oc=5",
+      "title": "ICO flags urgent oversight gaps in Met Police retrospective facial recognition",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYnM4WURTbDgxNXh0dVhHQzQzc3gwbGMxcWZOV2pFbWZKdHdZalZuX2F0bjg1NmF3Mm9tMDlRNENPOGhweWI0d19FeUkwWGxJUnBhWXJ0UFhGMlhNWHdWNWhqTnU1dXpScGpUMlJlbHJHc25ZaHl0S0NuWjRsYTRYdDQyT0UyTlRESnpCeS1UdnlVQkpCY2ozUFJxZk1DZm82aXlaeC1BdkhSR2FrTnlVWDBNTC1BamU3?oc=5",
       "date": "2026-11-23",
-      "source": "Global Advisory Experts",
-      "summary": "Indonesia Data Breach Notification: The 72-Hour PDP Law Rule for Business  Global Advisory Experts",
-      "jurisdiction": "id",
-      "region": "APAC"
-    },
-    {
-      "title": "Indonesian employers face full data protection compliance in 2026",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNT0FaVUxBZHM3bkVLbVphelVvRXhQVzFWWU5RWEhIUE44aHpKd1ZuWmNPNFJYN3BDUlhaRDVpeU05VHpPb1JRYW01MFYyMzhDX01vZTYxbzgzb2tyQnVqTWVtWDZ2U1QxTnVOWVZfNVNYeWFuNmVyeGxleEx6MW1EZUlsLWVJeTdNS1l0dW1ZMEVjZ3NHYTBRUUZ2akVmVHYxM2s4WmhFd3Rxd1BYODBab1JqclAwaS15OUN2c01YSU53NkR2dzh6aDJqSEhKRGpIRURB0gHTAUFVX3lxTE1PQVpVTEFkczduRUttWmF6VW9FeFBXMVZZTlFYSEhQTjhoekp3Vm5aY080Ulg3cENSWFpENWl5TTlUek9vUlFhbTUwVjIzOENfTW9lNjFvODNva3JCdWpNZW1YNnZTVDFOdU5ZVl81U1h5YW42ZXJ4bGV4THoxbURlSWwtZUl5N01LWXR1bVkwRWNnc0dhMFFRRnZqRWZUdjEzazhaaEV3dHF3UFg4MFpvUmpyUDBpLXk5Q3ZzTVhJTnc2RHZ3OHpoMmpISEpEakhFREE?oc=5",
-      "date": "2026-11-23",
-      "source": "hrsea.economictimes.indiatimes.com",
-      "summary": "Indonesian employers face full data protection compliance in 2026  hrsea.economictimes.indiatimes.com",
-      "jurisdiction": "id",
-      "region": "APAC"
-    },
-    {
-      "title": "From Decree 85 to the Law on Personal Data Protection: VCS accompanies businesses in compliance at each stage.",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcGVNejhGWGlYbV9kOHlMVUxWR2prSVNPR1JmVjMtMFpSVWh2amVBdjFhZ2d6UnBWNUZVcl9rQ2VzVU01M0hYMHQxcEJXeTZxVzBLYUhLZ0hsY1hCOFlZVTE2eGNNdkR4NHRhaG82YTNlTVhKNW1CV3pCRHVaVVIzblpOQWJEdE1UUTFLaEw1NkxwVThCdzUxNTZtQjM4ejdFeHZGUWN4NVZCVzZNQ2RWRS1NRXhHSG1nNG9VaEkwU255aExX?oc=5",
-      "date": "2026-11-23",
-      "source": "Vietnam.vn",
-      "summary": "From Decree 85 to the Law on Personal Data Protection: VCS accompanies businesses in compliance at each stage.  Vietnam.vn",
-      "jurisdiction": "vn",
-      "region": "APAC"
-    },
-    {
-      "title": "GDPR Article 30 Exemption Expands in EU Omnibus",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeDVWVkc4bnRqbjh1RFhELVJ6czc4Q0JRRUxyQ1VwZ21EazA2UE5CQXdrX3Vxc1lrZGhVVVRTSWVsdDhLdXpmcHN6QzE5bzZCVFROb1NSdW42ZnJvdGNzVHVtVTg3WUZjblZfbU0zZGlaeVpBeGtCNDBsU3E3T1FYcHhEdHplYzdaRTBveVUtOGphZw?oc=5",
-      "date": "2026-11-23",
-      "source": "CASRAI",
-      "summary": "GDPR Article 30 Exemption Expands in EU Omnibus  CASRAI",
-      "jurisdiction": "eu",
+      "source": "Biometric Update",
+      "summary": "ICO flags urgent oversight gaps in Met Police retrospective facial recognition  Biometric Update",
+      "jurisdiction": "uk",
       "region": "EMEA"
     },
     {
@@ -558,15 +603,6 @@
       "source": "TVC News",
       "summary": "NDPC Projects 500,000 Jobs In Data Protection Sector, Says Nigeria Wins Global Award  TVC News",
       "jurisdiction": "qa",
-      "region": "EMEA"
-    },
-    {
-      "title": "Recording Without Consent Kenya: Your 2026 Rights, Evidence and Remedies",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNemtQbEdPVjJId3c5LUw5R3U1M2tFYXNMZWRGbDk1S2p5OFN1RkYyUldmSE1oSUZqQmkwZ21TWW93VHBOUjA4MWlHcm9DUXNjNkF0VjN6UHRMY2ZWT21TVTB0YjdrUi14M19rNXlyaFVwdUlzVW9FNHNaUVlrN1pzNHVpTzRqNUV3U2J2NlY0VQ?oc=5",
-      "date": "2026-11-23",
-      "source": "Global Advisory Experts",
-      "summary": "Recording Without Consent Kenya: Your 2026 Rights, Evidence and Remedies  Global Advisory Experts",
-      "jurisdiction": "ke",
       "region": "EMEA"
     },
     {
@@ -606,6 +642,15 @@
       "region": "APAC"
     },
     {
+      "title": "Guide to cross-border data transfers indonesia",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb21IdlVESDdLeVlXcEMzODRzVXhLdWFrTG1SYmdRcWVJaXBlVWxjX3hKRGU5UXFkVjFBeTlSZUJlajFEYzZIYjBSZjNzZENOUEpNLXBpRlFraF96SWxMMF80MXBQYzdJTjBPNzhabE5DV0hILTRuOUlkY1BaZjdNSUxVM2RyQnJybjJZTUMtSUdnZk50OEY2eDV3?oc=5",
+      "date": "2026-11-22",
+      "source": "Global Advisory Experts",
+      "summary": "Guide to cross-border data transfers indonesia  Global Advisory Experts",
+      "jurisdiction": "id",
+      "region": "APAC"
+    },
+    {
       "title": "IA et éducation : une résolution mondiale pour la protection des données",
       "url": "https://www.cnil.fr/fr/gpa-ia-education",
       "date": "2026-11-20",
@@ -631,6 +676,15 @@
       "summary": "From Localisation Debates To A Negative List: Making Cross Border Data Transfers Work Under India’s DPDP Act  Legal 500",
       "jurisdiction": "in",
       "region": "APAC"
+    },
+    {
+      "title": "Kenya: Personal data without borders - what the Kenya – EU adequacy deal means for your business",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNlNUaGIxRFRVb1o1NmRiU0ZSV2pEMVZ1VXhOLWVla3E2bWlHSm92NDgwUTBiZDlkTnQyRk5UcVJQTmFFWHBPTkczbEdqQjV3UVNnaEJHYmE1UmNsV0pXbFE3cXFUWTlSaVlDbW54djNzdHdYMnJuNncyWENBVzFOQmlRYVVHTWhCcDNsU1puZWhsRmdyLWZNVGQ3bXh4UE5oMVdWRkQxVmRzOXp5ZlBFenBBUDhJYk9kS2xKbmM5RGJZUQ?oc=5",
+      "date": "2026-11-20",
+      "source": "Bowmans",
+      "summary": "Kenya: Personal data without borders - what the Kenya – EU adequacy deal means for your business  Bowmans",
+      "jurisdiction": "ke",
+      "region": "EMEA"
     },
     {
       "title": "Do We Have the Best Data Protection Regulation in Africa?",
@@ -676,15 +730,6 @@
       "summary": "Background informationDate of final decision: 13/11/2026Cross-border caseOne-Stop-Shop Procedure: the decision was taken by national supervisory authorities following the One-Stop-Shop cooperation procedure (OSS)If cross-border, LSA: Norwayand CSAs: Sweden, DenmarkController: Social Garden ASLegal References: Article 6 (Lawfulness of processing), Article 9 (Processing of special categories of pers",
       "jurisdiction": "eu",
       "region": "EMEA"
-    },
-    {
-      "title": "What Indian lenders Will Ask Their Fintech Partners Under DPDP",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSllxUGd4UFJGTENuNHZweklfQlJVVUxtVkFxazlmRi1uNFpvMTZUbFozd3ZacnIzcWVYTl9Rb0dwUmFqdlltWjI0a3Nra1FoUGdpbHNKTUl5Tkdad21fQW5ZWFgwRzk3al91YXRaNlpvNG9YbVBqTllFTXRPdklzd2JWMG95d3gtNkpxYkhoQlVRV1NnN0E?oc=5",
-      "date": "2026-11-19",
-      "source": "The Fintech Times",
-      "summary": "What Indian lenders Will Ask Their Fintech Partners Under DPDP  The Fintech Times",
-      "jurisdiction": "in",
-      "region": "APAC"
     },
     {
       "title": "Notes from the Asia-Pacific region: China marks PIPL's 5th anniversary, Hong Kong clarifies AI requirements",
@@ -831,21 +876,21 @@
       "region": "APAC"
     },
     {
-      "title": "No clear link between recent data breaches involving well-known organisations in S'pore: PDPC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vbkx2bXBvUFU5Zi1FRFF2YnFtdndJYURxQ1B4M0llMTY2LVM2TGFWSFVWSHJjdTMwM2VuUXJNVGs2eDJmU2xDLUN6SUVJRmE1blBaWHlyak5oX3M?oc=5",
+      "title": "Privacy vs press freedom: where should the line be drawn?",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbHFsSkpnOU5jRDJ2MnNiQ05oOURMVlo2VHMxU3ZiVy1TWEFEdy1vMVNMY2U0T2VudzNMVm1Sc3dEX2hMRG9rZkE5UG5jSkRGN1MxM2dlYjFSanlELWF3cjRUa0d3RTl1NkhKcFJrcF9GcXpVaVpWQTlFR1F2QTV0QnZKR2FzRVBBX2ZFTGd1bnR5ZXgxVm44cVRCRTVRdU1TcGlPN0xBREhnWWQyRmxPaXpiUmXSAbsBQVVfeXFMTlVVS2pBV0ZoYXhiZmJ3OW9obk9keGZrMnpqZzZmeXZUVnF3UHpOdGw4Rmh4eVExVlF2VG9iSzV3VXhPd2JlaU42QWR3OTNBMkY0bkhxdXNjak9jSXYxdjZ4NkxmaGtiUWxXeGNnMnZWWVZvM2JoajhUTnNPNEcwS081OExuRXZBcnBlbFcwQlhFUHJKczBabUVpUmFLMGhHWnhBRlU0eU4tTF84VUhVTkVHZllzRWFrRFhRbw?oc=5",
       "date": "2026-11-16",
-      "source": "Mothership",
-      "summary": "No clear link between recent data breaches involving well-known organisations in S'pore: PDPC  Mothership",
-      "jurisdiction": "sg",
-      "region": "APAC"
+      "source": "The Hindu",
+      "summary": "Privacy vs press freedom: where should the line be drawn?  The Hindu",
+      "jurisdiction": "il",
+      "region": "EMEA"
     },
     {
-      "title": "Kenyan clinic Nutrihealth wins rehearing of KSh 1.25m CCTV privacy award",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM0tVdFJQRGpWOGJZX2RlTGNMTmVwQVQ0TmF1R3pPUU1aZ2U2ZWF6YzZRWlF5eWZBV0F5UGdwT0J5UmR1ZEV2S3ZRbGFvMWVCWnA2MkxBanRrWW13WFZnWlZqTDlxdW1SczhYeVVsRG16UkMybGtUZVh0eTF3Rm80Q1doMkw2aDQyeDlTTXpmZDM1U25y?oc=5",
+      "title": "From Approval To Verification - Treasury Resets South Africa’s Cross-border Crypto Rules",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONGRKekVzbjRqd2sxZmFIRVBfOEVUYkgwMUdLZXJia2JHbmZKcTBBMU5MSWUyNUpaRVU5UmJQX1Q2a2Rwb25EaGM4Y3pOWHhraV9DZDNUdWhTUzJNb0xwS3pNa0s5eXlGdVl0Qy1yZkhLbFVXRVNWWTZ0ZFdvN0FkN05BYzVyMVJtU2xTYjdwdzItNDhQdndCSFFUZ0xaZFdOSDNqa25Bd1loQTJtTnNGRDRTT3R0UzBCeHpSWWhUT3FfWUZudmEweWxOXy1CS19lNU84bnhsS3RNSF95c1hoQVNTbFptTmxuZXNWUw?oc=5",
       "date": "2026-11-16",
-      "source": "PPC Land",
-      "summary": "Kenyan clinic Nutrihealth wins rehearing of KSh 1.25m CCTV privacy award  PPC Land",
-      "jurisdiction": "ke",
+      "source": "Legal 500",
+      "summary": "From Approval To Verification - Treasury Resets South Africa’s Cross-border Crypto Rules  Legal 500",
+      "jurisdiction": "za",
       "region": "EMEA"
     },
     {
@@ -856,6 +901,33 @@
       "summary": "When The Machine Decides: Is Your Privacy Policy Compliant With New Automated Decision-making Transparency Requirements?  Legal 500",
       "jurisdiction": "au",
       "region": "APAC"
+    },
+    {
+      "title": "India opens consent manager registration with a ₹2 crore net worth floor",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMDVMcEh6ZUxMbWstc3lDdThSZXl5bm5WdDlmUTg4OEo4amtMQ1lBNDV2NlRzM3N5TlF3T0lHYmhfdE9LajlaM2xWWThuaWotZVY3YXJuV0FMaWNmWmZ0Zy1mV29xa3pkc0ZwN0JMYjE0aHluRWVtSDlUU193VEhwY3RvSWMxV1NzdFh4WWk4U1pNaUU?oc=5",
+      "date": "2026-11-15",
+      "source": "PPC Land",
+      "summary": "India opens consent manager registration with a ₹2 crore net worth floor  PPC Land",
+      "jurisdiction": "id",
+      "region": "APAC"
+    },
+    {
+      "title": "Digital Personal Data Protection Act, 2023 (DPDP Act): Your Data, Your Privacy — Or The State’s Surveillance?",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNN0xHUGVxTWRBZEVkbTZGdUR5ampHNS1idFcxVG5iekQxWldLQzByUndFTWQ0Q3lpcUx5bTFzWGI5WHllelkwVFVETy1IcXJDZmw5TEhkUENPcUlJRGh6d3puZlViUlZKVERuVU45enhadFcwbGZXTDM3NGN3MFM3c3hXMVUzYjRGNzFxYkY3VzREdlFYcmc3OEstUkg4al9sMFdCSG9HVVlvbVprZHd3aUFkQTNKaEh2d2FidmpScUFRVFQ5eF9FLVhMM3Y3TDVBWWpoNQ?oc=5",
+      "date": "2026-11-15",
+      "source": "Kashmir Reader",
+      "summary": "Digital Personal Data Protection Act, 2023 (DPDP Act): Your Data, Your Privacy — Or The State’s Surveillance?  Kashmir Reader",
+      "jurisdiction": "il",
+      "region": "EMEA"
+    },
+    {
+      "title": "High Court questions ODPC's authority to award compensation for data privacy violations",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BdEFxbnZJbEdHZXlZQzRodkFKMFNRUUNDQTNFdnNrVnVWUWM2VlJtOUdwdVBFM3ZZc3lFR09vZEhnLW93b2lOankzT1hoQ3NxLUtIZUJNMG11cjZRT3l0YTNRQTlkOThqUmlGdTI4NDc?oc=5",
+      "date": "2026-11-15",
+      "source": "TechTrendsKE",
+      "summary": "High Court questions ODPC's authority to award compensation for data privacy violations  TechTrendsKE",
+      "jurisdiction": "ke",
+      "region": "EMEA"
     },
     {
       "title": "India Data Protection Board Has No Appointed Members as Consent-Manager Rule Takes Effect Friday",
@@ -876,38 +948,11 @@
       "region": "APAC"
     },
     {
-      "title": "South Korean privacy regulator investigates Anthropic over Claude account data exposure",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfQ3VBbXFKM0g1MTY0aUw4eno4cXlRT25JWDN3VWphT3JlRUNwMnRvWGdmSkF3VzdQc0hQR0ZZRHQ4aW90YXRTTGkxVC01bTFKUWtsNGNFd01xU2hsQ0c1UUR0U1FRbnlLWXhwbHdmQlZDUGZKM0tvcHlJUQ?oc=5",
-      "date": "2026-11-13",
-      "source": "Digital Watch Observatory",
-      "summary": "South Korean privacy regulator investigates Anthropic over Claude account data exposure  Digital Watch Observatory",
-      "jurisdiction": "kr",
-      "region": "APAC"
-    },
-    {
-      "title": "Singapore PDPC finds no clear link between data breaches",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSGNJcUh2NVRJM0RtbktvYWRFcXhmZWF3cjFXLXUyM1dQbWRheTZUTVlOT2xPMjNGVHg4QTJIMFhZSmlCdnNxc3ZVelBXeHlHLWJsUlRiaEt2UVZPdlBtLWppbDdhZllXMlVVN1VjSDZUMWFqYUdIV0huYV9jblkydzZlSU53U1hTWW4xQjF1Y2ZnVnRlUnRzTlV3YUJmdENMN2ZhdjlrTlR0N19wSnRJclROcDFJQmc?oc=5",
-      "date": "2026-11-13",
-      "source": "UA.NEWS",
-      "summary": "Singapore PDPC finds no clear link between data breaches  UA.NEWS",
-      "jurisdiction": "sg",
-      "region": "APAC"
-    },
-    {
       "title": "No clear link between recent data breaches; incidents appear to be result of 'opportunistic attacks': PDPC",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd1pVNmYtZlA5Mmx3Q0RLTkRsM0M4UFZhRjltZ3BjalkydU1CQ1hhQ0l6VGNBR2JPOFdoWDhOcHZ0X0dlcjVrbXBON3VnbDFuX3U2TkJLSjlnWmstYVV5RC1IcUJXdUlyUmF0blBubkM2dEZyWXJDTlQzWWZTSm5XeDNLcHFjU0lxb0QxaFdKV2l2RE5QTUJBY0U0c2lkMzZXa1E?oc=5",
       "date": "2026-11-13",
       "source": "CNA",
       "summary": "No clear link between recent data breaches; incidents appear to be result of 'opportunistic attacks': PDPC  CNA",
-      "jurisdiction": "sg",
-      "region": "APAC"
-    },
-    {
-      "title": "Local clothing brand Our Second Nature hit by data breach; customer details exposed",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUDktYUNKVDlvM3Nfc1dlZjduNXMwc1E5Nnd5QWNSaGR3T0JYSG1QbzVMeVlEc1lEbUNkX0w4T3Y5X2NOaWhPRE1LQXFyd2JLN2Eyb1JhM3BoTXl0SnR5YVJoTndhQlp0M3VCdW9YQWg4dWV2b3NJN2dVenhLN3dHSTZ2WmxsSFFKQnRQU3N0em5CdkdmYW1fTVBuZW1XX3d4ZjlFRUpsY3dBVWc4RVFISlVwZW95d3F4T1JGZ1ln?oc=5",
-      "date": "2026-11-13",
-      "source": "The Straits Times",
-      "summary": "Local clothing brand Our Second Nature hit by data breach; customer details exposed  The Straits Times",
       "jurisdiction": "sg",
       "region": "APAC"
     },
@@ -927,6 +972,15 @@
       "source": "Legal 500",
       "summary": "Indonesia’s New Personal Data Protection Regulation: Key Changes Under GR 33/2026  Legal 500",
       "jurisdiction": "id",
+      "region": "APAC"
+    },
+    {
+      "title": "NPC sounds alarm as 10 gov’t agencies report leaks The National Privacy Commission or NPC announces 10 government agencies had submitted breach notifications following reports of potential data leaks. Full story: https://www.rappler.com/technology/npc",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORXVkWXI4dG1vVjNJWTZZOGpMcHVtVHEyWmpOV0tjd1c2eXluTEhhc1JTbTF2WklXTkFKMXlsWjBENFAtM3BQOUh6Zk5MU1UyaWJSRUF2c0tFazhPdkRtMFhTeEE5a1VVYTg5cVJ5dnBzY201d05pbG0xNUk1V1R1VXJNNS1uV20zeDRtSmV5dlg5ODlfSTlmelNlNFpxcmoyZXBLZDhiU0h1bDNqMF9pRFJnTzdkTjdpNWZtb3UxMy11cGJFcUQzdmFWY2hWSkE3RG85Z0dVdm1Ldkhp?oc=5",
+      "date": "2026-11-12",
+      "source": "Facebook",
+      "summary": "NPC sounds alarm as 10 gov’t agencies report leaks The National Privacy Commission or NPC announces 10 government agencies had submitted breach notifications following reports of potential data leaks. Full story: https://www.rappler.com/technology/npc  Facebook",
+      "jurisdiction": "ph",
       "region": "APAC"
     },
     {
@@ -957,15 +1011,6 @@
       "region": "EMEA"
     },
     {
-      "title": "IOL INVESTIGATION | Stolen South African personal data traded on dark web as breach reports mount",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRm84d1YycGNQTkNyVGxMTWY2UVFLNFh6OGtGNDZ5Q3MzRk1UTFZSM21WZllISEFWU1RGZGV3MFJWcWtLV3VOWkVNZzdGSUhLSnVIaGlFNDVRQWotbWtWUVE2VEUxRnJFNThpV2NhVnhfVlBuRG81enNOUWtST0dtaHJtOWwwWHlFNFk4YkRwR19tU0xaejZhdzBJTWllSmljRHl4TzQwSWw2Zy1nY0VjdnRLUk1KdEhtRWxNdFRCLTRuRm1icjRoTFd4YlVaSGNwejJuNlZEaGlsUF96MUJaSTI5SlpYNmFoS3kxVA?oc=5",
-      "date": "2026-11-12",
-      "source": "IOL",
-      "summary": "IOL INVESTIGATION | Stolen South African personal data traded on dark web as breach reports mount  IOL",
-      "jurisdiction": "za",
-      "region": "EMEA"
-    },
-    {
       "title": "Privacy watchdog, HKPC deepen cooperation on AI and data security",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNFpCQVNxNFZEaTJUUm9CSDVEcUVWdGMzVThvMlFqQlBPc2RoTUhzaDhMUUFxLU1YSW1MZW1lU042TUhESG50Y3R0amptaUdPMW1fVi1SQVhPRTRJbll5MUdZS2Z6dDR3N25QLXl0MlRJcERTak9ma1JBRFl2aGxRc29TbXFFcU1DTkxEamtQc0JjakpKcE56ZzI0ZWYzWFhNWTJCQlZSWDRpcFhSTXA2cGtUWEhIQQ?oc=5",
       "date": "2026-11-11",
@@ -980,15 +1025,6 @@
       "date": "2026-11-11",
       "source": "Global Investigations Review",
       "summary": "Taiwan: internal investigations – legal frameworks, confidentiality protections and cross-border practice  Global Investigations Review",
-      "jurisdiction": "tw",
-      "region": "APAC"
-    },
-    {
-      "title": "Personal data of Dementia Singapore’s app users potentially exposed; unauthorised notifications sent",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ3ZBM0VtOHdwUG5mRFQxLXRTNHZqOXI3NnZ6YWY5dlZrUHl0UmJZMnJaazNKTXc4em11eEp4Vk91cnFqS0U5LTV1VU8xeUVTUXlURzFoMWJIOHRWV1hxRGRDN3Bfd0tkQ3BaTHpDOXcyaUJuMzd4U3JjWXVDOUk5cmIwZw?oc=5",
-      "date": "2026-11-11",
-      "source": "Yahoo News Singapore",
-      "summary": "Personal data of Dementia Singapore’s app users potentially exposed; unauthorised notifications sent  Yahoo News Singapore",
       "jurisdiction": "tw",
       "region": "APAC"
     },
@@ -1029,6 +1065,15 @@
       "region": "APAC"
     },
     {
+      "title": "Cyberattack on Singapore school meal app exposes children’s personal data across four schools",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS0hYNkJ3dlI4c1FvWURTWEViTGI4eXhrNmpMV2puSTZscFVFZTl4M1VRQlNfNlhkMDBFR2F1QVRubUhneGRRQ2RKZEMwdl9ud1lLZDI0SmN5SXBRTy1KRXg2aGxLZ3NTU2pwQkdlVzF0RUpCNkd0MGJTRTJOeEF2T0JfQ0YxaEtGb2pJQQ?oc=5",
+      "date": "2026-11-10",
+      "source": "Yahoo",
+      "summary": "Cyberattack on Singapore school meal app exposes children’s personal data across four schools  Yahoo",
+      "jurisdiction": "sg",
+      "region": "APAC"
+    },
+    {
       "title": "Philippines confirms data breaches involving 10 government agencies",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU2NuTk5vTzRKLTFTNlRicXhPZkpLb004RkkzbVgtRC1PMnUyQkgtbDVzTXozUDdkaEtxSlFjb21hQVBaMmQtYzVZY0RZdHRGOUp2T29lcFNBSDVyS1pTQ3hNdmFNZk41SXo1R05MNF92VUVLYlNNdG9UdXRuUFlaMGdFOGViVnFQNHdJMndXT0ZLUjI2NFB2U2gxZVZ5TmhhRGdGUHY3ZkJzZkFmNWwtUXlsYy02cHNuTzhFMHYtUmHSAdYBQVVfeXFMTUxIRUdLNVNrNWctZjU1NjVBdFZZUGFkYWw2ZmlnWnNtOTZMNzAycFQ4aUFQOEg0RjNhSTZuQzNwUEJwSG5CeHprNE1iY0VZdVJaZi1FRVg2RzVsOW5LVTc0cU1TS2toZGV0TGFxNDJPUkRQNlZsVmtrWjJNTDkyUno2QmVzejBNeHlid09WR081THhCWkZ0ZTkxcEUwN01ZQ0YwNUJkSUx0b3lFcjczc3lPOEgzNHVVdzlmallFSHpRTjdwcVpLR0h6Mk05Sk0zT0FWekdvZw?oc=5",
       "date": "2026-11-10",
@@ -1056,12 +1101,30 @@
       "region": "EMEA"
     },
     {
+      "title": "Digital Rulebook: Simplification Of EU Data Protection And Cyber Rules",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ21RVFlDbjE2UXVXMjVuTl9lUzI5Z0diRlI2cTdOT0ZrRkkzM0JFUVhKSG8xbjdQWGpOcng3MGNXZ0pJU2ZYQ21xQ1dmYUxfMnZ1VThzendhZXZJWUVOaEdnN0U3dDFiaERvTU5zeE56X1czYUE0U2RtYmJfcnNCLWl6d2VrVk5aUHZEakt3OUhmcTdadEJ6QUZvc0RvQm01Sko5R3UxNUZoSlV1UXYtc2NLVEMwb28wOGhjMGVDck84RlQzSkptajRn?oc=5",
+      "date": "2026-11-10",
+      "source": "Legal 500",
+      "summary": "Digital Rulebook: Simplification Of EU Data Protection And Cyber Rules  Legal 500",
+      "jurisdiction": "uk",
+      "region": "EMEA"
+    },
+    {
       "title": "South Korea: PIPC publishes report on smart-glasses and privacy recommendations",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMFpxM1BqMHBXWURTSXRmT0J0cG5ZZXY5QlV2aGlBTzB3N0ZlYnBnclZHOHhWUnhObXRheXRfVzI3Y3JjbDNIOWtQX1BVTGI4clRaQkhzM0pnbzNmTnNCUlhXUHR1by1Vd3hQZUE4ckVOc2thLXBsSlNuNUoyLXJ6anhadlhTNjVEeEZXalZB?oc=5",
       "date": "2026-11-09",
       "source": "DataGuidance",
       "summary": "South Korea: PIPC publishes report on smart-glasses and privacy recommendations  DataGuidance",
       "jurisdiction": "kr",
+      "region": "APAC"
+    },
+    {
+      "title": "News - Data breach at reservation partner exposes Singapore Airlines customer data",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZWlmQVB3TEg4bEwtQmNXa2dBdjJVU1ppZm1OeU9UMG8yMGc4SEdoZE1hS2dZMlRrZnZlSWdUeVRrLVlyN2U4X3dwdnFmVk5qcFN1NjJ0dkNDMkpIREc5SXg3N3EyZXJoYkN3YUJJRktKZ0gxbXNvTW01X0JNMldoZ2VSY2pxaWlCOExISXFIb3pvN3VKWkZFZkhmVzdWdjJsRUhqeVM3OGRIajgwTGpr?oc=5",
+      "date": "2026-11-09",
+      "source": "teiss",
+      "summary": "News - Data breach at reservation partner exposes Singapore Airlines customer data  teiss",
+      "jurisdiction": "sg",
       "region": "APAC"
     },
     {
@@ -1092,12 +1155,30 @@
       "region": "APAC"
     },
     {
-      "title": "NDPC pushes data protection as business priority",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9mdzgxMENub2IyZm1KSFNiWHd1ZTQ3WUFyWmlXajBvOVYzeDZTWDFkeVNKMWEzTWRKTFhxRmFRcjh6ekRrOU5HYXVSVm9HcWJkSUJsSFlaM0FpRFczSW5JMHI2SkFmUGtPaEJ4WVI2cnd3UGVMWUIwUg?oc=5",
+      "title": "A New Step Toward Modernizing Justice in Albania: Judicial Transparency Meets Personal Data Protection",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQS2Vuc0JYNDkyem56aWc3RHNZU3IzNjloOFluQ1hGOVp5Mk9NbmpaOWdFellGTUFMbFZ2TWtLek1sbnYzUFg2RFlTV2VVQWU5ZXlvcktTUlZramlFRU52bFhUVGZSdVJJSHd5Y085M2NGbm9JSy1TRGNjQ25pWWdHTk5LOVI1cEhCam5YaTB5Qm5wYXByTGcwNmxFcXg5eWRWdTRIYjFIb3U5N3RJRWhqNzhScTdYQ2ZJaGNUMndrcElab050OEpwZEpjcHN6UQ?oc=5",
       "date": "2026-11-09",
-      "source": "Punch Newspapers",
-      "summary": "NDPC pushes data protection as business priority  Punch Newspapers",
-      "jurisdiction": "ng",
+      "source": "United Nations Development Programme",
+      "summary": "A New Step Toward Modernizing Justice in Albania: Judicial Transparency Meets Personal Data Protection  United Nations Development Programme",
+      "jurisdiction": "id",
+      "region": "APAC"
+    },
+    {
+      "title": "AI and GDPR Monthly Update",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPb3pHYXlFNFotZTkzM2tfOHRFQmtjRFVuckZwVlNJQ09OSXVTMFFIS2h1bEh6dEZBUjQ4Wl82TEJHOEdIUUhLdk95UW8tMFF6QjF1WGhCU0NBcWtndEhMQm1iWUpOWEJkaEhNNkoxbHpLZFc2WExjaldxSkhFNGtLV3BWLVh6VFRBVXZiQmZHSG5hZlJRcUVPQXRzd3dIWk1kUWVCTjhLa1NNdGZqdXZHakprX2Z0cmJrdmJhdlJ4bUZWb052X3VPTVhCX1ZHS29IczdSYzZtb2FsNlZzVVJIQlpldUc3Z3NIVGlhNS1ZTDNVdnVPR180dGJZMllySl96VmVZU2pvdmxpN0NocE5DUjN3?oc=5",
+      "date": "2026-11-09",
+      "source": "Dentons",
+      "summary": "AI and GDPR Monthly Update  Dentons",
+      "jurisdiction": "eu",
+      "region": "EMEA"
+    },
+    {
+      "title": "ODPC drops the hammer on Kenya’s corporate heavyweights for privacy breaches",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORHdEbG9pS0NEMHIwR1BOWF92UlE4dkdQbFNPeVpEcEJ1elI3NW90d1FLNEZER1J0T18yX3JSd211Q0Ezb05nX3ZpLWp4YktrQzUyY1RHU2NfaFE1OUt0bHk1VWxEZUJZNVdZLTN5V1ZqTUhwYWxhWjFqb3ItaDlCbVBmRl9wX1Y5UTZ4VENLbnd4clphZnotUEMyRUFXMEZIcWs2VTdld19HV0tzX0E?oc=5",
+      "date": "2026-11-09",
+      "source": "HapaKenya -",
+      "summary": "ODPC drops the hammer on Kenya’s corporate heavyweights for privacy breaches  HapaKenya -",
+      "jurisdiction": "ke",
       "region": "EMEA"
     },
     {
@@ -1110,22 +1191,22 @@
       "region": "EMEA"
     },
     {
-      "title": "Nigeria Data Protection Commission NDPC probes Lotus Bank, University of Lagos UNILAG, Others Over Allege",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMEltR0pUY2c2ZDkxU3ZLbFBsMUNhbm4zWW1IbkZRTjc0WHJUTllhS0t5X3dnaW5IUEUyX1BSTmw3Y0JRY0ViTVVLRnRhU05vdXVHdWplMUQxS2Q0Ul9xSVhSc19US1ljT3NLcUlHZlU0bG1tbTlhUW9lVU1mN3IyXzlrelJUNVowNFc5MHRmaEFGV3FLOC1yUm5zdnhFejcxai1TVG1uaWxNSVnSAbABQVVfeXFMTnJzUnRhX3M5dno1Z2pXWlgtY1M0QldrMTNGc0YtVENmV0ktUWVkTUcyNGVBakctMzJjcTFxZi1rWFRtcUYxSWwwdEFsaVgyYlc4SG5pS3hSMzh4c0Y0SFFselpDZW5lcUFwUlUzanJfcmxNLXh0S3FVYVhkY2s2VkIwNkdhZXFQd3h6VEJjZFBESGhmOTBubWt6SV9SbHBNalZldzd2ZHhXUzFmRzNEenI?oc=5",
-      "date": "2026-11-08",
-      "source": "Nigerian Voice",
-      "summary": "Nigeria Data Protection Commission NDPC probes Lotus Bank, University of Lagos UNILAG, Others Over Allege  Nigerian Voice",
-      "jurisdiction": "ng",
-      "region": "EMEA"
+      "title": "M1 hit by data breach on Oct 30, customer data exposed",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04SDc0cmJHaWlITGxqYmNYUmVObjloanlIOGNTZmVjVFBaUXIzU0UyNVdEbGM4eDBDZGZMa3VUN3hnSlRILVBtdHA1VHc1bG1lVXQzc0lpUGg1X3IyVWZmc0FMTWtyVzl0dm9Z?oc=5",
+      "date": "2026-11-06",
+      "source": "Yahoo News Singapore",
+      "summary": "M1 hit by data breach on Oct 30, customer data exposed  Yahoo News Singapore",
+      "jurisdiction": "tw",
+      "region": "APAC"
     },
     {
-      "title": "Indonesia's One Data law to enable government data sharing, complement privacy rules",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSnVPdm81WTRKN3hEY0FGYmRmd01SMzZsZWVaLXZPdktUV0tNcHNNWWZ2R05qWWI0eWN3TlY5M1E3a1E0M2Y4RlFFb1RlN0hkeXdvWi03TXpaeFJreHl1NTA4T3ZmVVl1T05nRnl3LTRVLVlxR28zWDc4NEVZczloYjBwZmZ1WXZNek0yVG5VNW5WNW5SRVRxTlRiVzU0bjVIRTRQYVdBM1h2ODJCTzhGYTZuMGo2Q3MyZVBESUJnUUtwU2VL0gFaQVVfeXFMTnFaOXcwWm9iRXdka3pBRlVtM2RGSUhXY1dJZUNQNDQ5QTUxVmZQazl3bW5HRHV6MC1IVmdNMDZIUnRUS1hBZzd2aUw4Y2RhQm5BWDhXdGlpcWJB?oc=5",
+      "title": "Assessment Of The Personal Data Protection Board’s Principle Decision No. 2026/2035 On The Monitoring Of Corporate Email Accounts And Work-Related Communication Channels",
+      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOcGFibXlKMzhBMXRrNVRtWUJMUGszWnBhZkZSNVRaTzVSc0VaNk1qS2xZZ3pZUUpfcWRSUUVHdGY3eWR6aTVlX1pKZ09DbjBLb0djUmF4MHB3LXdxOGNkb3U1MzUwaHl1cHhZUVpaQUpXaW1rY3lDSm1OZ3pnRFhYYjVqNGdlRmU3ZDhCS09MYTAyelpDeTBQOFMyOHJVMUR6TjRMc3o5S0p0bXpiZ3E5RGhtSTZpWlB6OUtkNW9UcEpNU01xQlpidmxxeU5ad2l0X093UzRKY0VLbU1sQlBMY3lsTnc5NmFCLUJFWVNmMklpRGZlRE45RWtfd0ZmaHQ2OVN5YUk0TllFNzhVbXp5ZHphbUdjeGdneE9PRHhzbzN1MXNSb3l2RVRYdE1xcUlodXV5eWtfY1F2ZVl4MklCay0zOVJ5Ylc0emRvSWNn?oc=5",
       "date": "2026-11-06",
-      "source": "MLex",
-      "summary": "Indonesia's One Data law to enable government data sharing, complement privacy rules  MLex",
-      "jurisdiction": "id",
-      "region": "APAC"
+      "source": "Legal 500",
+      "summary": "Assessment Of The Personal Data Protection Board’s Principle Decision No. 2026/2035 On The Monitoring Of Corporate Email Accounts And Work-Related Communication Channels  Legal 500",
+      "jurisdiction": "tr",
+      "region": "EMEA"
     },
     {
       "title": "Mrs. Awatif Al Khouri Discusses Children’s Right To Privacy In UAE Schools In An Interview With Gulf News",
@@ -1137,13 +1218,13 @@
       "region": "EMEA"
     },
     {
-      "title": "Court keeps Coupang’s record data breach fine in force",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOajRYM2dKcmpWeVRPUVBneGlTWE5JaWZncmQ0U2V5VXZfR25sX0Q3U0FpeDVid1NLR1JMSGxhQlJSWmNyRTBCRHhWRzNrTDV0bnlkQ01NMzEyY2Y2YThpX1hOb01lc2Y5bThMa0RxUDlvdFZiRG05aVd6dVBiSUZ4UExJYUFjVEtWT0VnOGt2M1RwMGM5UlJYSDdlNnhBbkNuZFRzWVVHZDRNZw?oc=5",
-      "date": "2026-11-05",
-      "source": "Korea JoongAng Daily",
-      "summary": "Court keeps Coupang’s record data breach fine in force  Korea JoongAng Daily",
-      "jurisdiction": "kr",
-      "region": "APAC"
+      "title": "Parking Lot Operators Stuck With Privacy Suit Over DMV Records",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVXo1dGh2eHYxYm94aW10U25UTS1YWVFPdGdzSlhtRTJIbk5LVnNOazV6dGgtb1g4aGtmR3dzRDBwYWRXWDE4TGl1TGhURU9nWnd4eExUSFYzYjJhMHBFQ2VLX1BUTXNKZkxZSzEzWlNxdU5qdGNUcUFFQzMwYXQzNWJHejUxMlhZSHd1TVFJUHJuWlItQi1ST3ZhMzRFeEJTekVmMjVB?oc=5",
+      "date": "2026-11-06",
+      "source": "Bloomberg Law News",
+      "summary": "Parking Lot Operators Stuck With Privacy Suit Over DMV Records  Bloomberg Law News",
+      "jurisdiction": "il",
+      "region": "EMEA"
     },
     {
       "title": "Privacy Commissioner issues a wake-up call: ignore it at your peril",
@@ -1191,6 +1272,15 @@
       "region": "APAC"
     },
     {
+      "title": "India's Data Protection Turn And The Future Of Arbitral Confidentiality: Lessons From The EU And Singapore",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPYkM1YmlWeGZsV1RWcW00bzhrV24tSjRkSjFFYVduOG5Yb3gxZmJfM1hHZkZiSEF6VFJBNUZTRWw2N0dDS2xkM3ctdHJuX0dOaHlGaXUwcllVYkNReXJKaW02OW1vd2Q2YWtfOTRBeWtDWlpLc3Uxa2JqSlNzRGE4LXBvbVJHaU0xXzl2SWdMcVo3OXU4SDU5U1ZFN28zVjNDRFhGNEtZTnFMcEN0WjBidEwtSEkzN2VNWUFCZUFUQV9oNmhWeDBjMGI1TENGd3RTcjRTRXNzSnloZlgwZlF0Skhucm45OVRCU0NpUzMxcHljRDUySkx4QUg1MWNJY2hWa0QzYThfZFo1MExFVHc?oc=5",
+      "date": "2026-11-03",
+      "source": "Legal 500",
+      "summary": "India's Data Protection Turn And The Future Of Arbitral Confidentiality: Lessons From The EU And Singapore  Legal 500",
+      "jurisdiction": "sg",
+      "region": "APAC"
+    },
+    {
       "title": "Major data privacy development: Indonesia enacts implementing regulation for the PDP Law (GR33/2026)",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSWFrTmd5bzBzbVhCLXpKTXUxakZteGZGY0tya3ZFb1d1QXZ6djFhT2xTWGtXdWxzSng5NkhNczFKVnhLNHYxbmVqVGtvLWZLelI2V3JVZlNWTHU4eWphY25oclJhVk5nTHgxMFFkVlpKcjdfTlBNVmYzb1oyWXo3eTBLMHgxUlNIam1lM0FVWEtCZ1k1UE1FazIxWHdnWjdyZWRQeEwyRC10a1NZU2FpQ0xjU2lOclJod3ZJLUEzeXhpVUltOWFlSko3NWo?oc=5",
       "date": "2026-11-03",
@@ -1218,30 +1308,12 @@
       "region": "EMEA"
     },
     {
-      "title": "NIA begins enforcement of biometric verification regulations",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYXNmT0poTDhpYndkQUZFZkRzZ0lvV0VYb3BmR0FOaFByanYxQy1BYzdtWWFrbWw1QmJkT3FnN3puMVNzVjZlOVl2ZTJyaUZQSkItUE1JcGFNVHd2aFY1ZkI4elJxd3FGeUQ5bEpXN1RtNHExUVk1SWZGRl85ZDI2NE9CNE5iYkI0M3pOeDBEVnU4Y0hKUkVjYXZTSDFkdDRyci1INFZjUzdDZw?oc=5",
-      "date": "2026-11-03",
-      "source": "Ghana Business News",
-      "summary": "NIA begins enforcement of biometric verification regulations  Ghana Business News",
-      "jurisdiction": "gh",
-      "region": "EMEA"
-    },
-    {
       "title": "Cosme Data Breach Exposes 3 Million Users as Skin and Hair Data Leaks",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNlpBck1ieVRFNkpNYi1mV21ZRkZpM3p0M3FmWGFOTzlfTGZjQ2REcEpzUlplV2VWa2VTMGxXX1lVY1k3MVFWQXZkZjRDNXg2RmRsUnZmSTRJMmp6X0FWc09Ibk51VXpKcFZPcUFZMzh1NFVIcjc3RkJQOFhIMTJ2cmJCb3I?oc=5",
       "date": "2026-11-02",
       "source": "Homeland411",
       "summary": "Cosme Data Breach Exposes 3 Million Users as Skin and Hair Data Leaks  Homeland411",
       "jurisdiction": "jp",
-      "region": "APAC"
-    },
-    {
-      "title": "Meta says it met Hong Kong privacy watchdog over AI-enabled glasses concerns",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOHpOSlkyT2hxOUVxejVzNDlrVFctUDU5VzhZb21QcDlIc2pwREpyS0ZQdVNnVnBPWUwwdjVOU2FLZ3JGUjg4MGdEdWF6c0RSY1VPR3E3ZjNhTlF5dlNGU1dpb1pKV241djRDS2twNXc2ZzVLQzI1NXlTelB0NWFRTWFidzZyY3BhQ3MtckFLX0U0cGplTE1xZG5wcTFxUklRclAzNlUxN0p6dGR2c0xodDFEa0hoLWU2YmUzLVZQOElzZTdBMTBTY2tTNTYyX1diNUHSAdIBQVVfeXFMTzk1M3dpM1JwVU1CM3lqank3X2xMLU1TQk1iMkdEV1owMmlNTEU2TFJKWTBEUHdEdkkyby1tU0Y3UnRmVUFWbmRfSGhfUHZKcExzd0trSjlsQnFlWUZVc2hhemNzYVZDRkE5aU92ZjBFZ1pnTkVlbVVnTWowemVXREprUjNZV1JfcmVmVlJjNWFZSTczWnE1aFo3OTRYNllZVWJnZkc5YTRsOXIyTW5lUG5ZVTRDd3c4dnVwcW4yVzQ2WER0MVgxa3FzMHEzSVdEemxn?oc=5",
-      "date": "2026-11-02",
-      "source": "South China Morning Post",
-      "summary": "Meta says it met Hong Kong privacy watchdog over AI-enabled glasses concerns  South China Morning Post",
-      "jurisdiction": "hk",
       "region": "APAC"
     },
     {
@@ -1260,6 +1332,15 @@
       "source": "Yahoo News Singapore",
       "summary": "MoneySmart data breach hits S’pore, HK users; IC numbers, financial info potentially exposed  Yahoo News Singapore",
       "jurisdiction": "tw",
+      "region": "APAC"
+    },
+    {
+      "title": "Changes to the Privacy Act impacting financial advice firms",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYzNlVEVGdENTU2tJcl9IWEdwLUJiZkVoVTlzSkpBYjFzUFpvc3ZfM0NRTW9SV1ZmTmE3aGRQUWc2NmZLUkQtbnQyN09BVDdWTlJMcDZ4SjloQmVydnhuUklQNHRwcEFEZlE1UDlfbDJqWHhvYXlVZ1lscVJFemtUSUs2aHFJSmxBVHJ3Zks4QzRvYmw1RTQtdnV3SUtnUWhoVFZKYUdLR2NVbUk?oc=5",
+      "date": "2026-11-02",
+      "source": "Professional Planner",
+      "summary": "Changes to the Privacy Act impacting financial advice firms  Professional Planner",
+      "jurisdiction": "au",
       "region": "APAC"
     },
     {
@@ -1297,24 +1378,6 @@
       "summary": "Thailand Issues Personal Data Protection Guidelines For AI Systems  Legal 500",
       "jurisdiction": "vn",
       "region": "APAC"
-    },
-    {
-      "title": "St. Luke’s Medical Center and the National Privacy Commission are conducting a joint investigation into a cybersecurity incident involving the hospital network's mobile application. National Privacy Commission spokesperson and Deputy Privacy Commissione",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUS1kd0E1amVmemp1RURSc0ozcktZTDdLdkIzZkhCT3lfaFJKdDdqLVpnT0wzVjlmcENqYUZNTzlPRjFMb3JlY3hTbGx5R0FZUEtkVWFCY0pCVkVpR3ZJR1Racl9UeWNEQlRiV0F5UUFSejJ0ckt2dmptMU5ielc1OHpfdzBObUs1ZEFON1ZHUXloUVh6anliX0NsY1daZDlTZHZSSTc3ODFzRkVMdTdNR2E4X1BhWGxQVDdkbkdfcExPZ0VEMEk2aEx6T3hQY1F2dTgzQmVlOUR5Y2JqX2c?oc=5",
-      "date": "2026-11-02",
-      "source": "Facebook",
-      "summary": "St. Luke’s Medical Center and the National Privacy Commission are conducting a joint investigation into a cybersecurity incident involving the hospital network's mobile application. National Privacy Commission spokesperson and Deputy Privacy Commissione  Facebook",
-      "jurisdiction": "ph",
-      "region": "APAC"
-    },
-    {
-      "title": "Data Protection in Kenya is Becoming an Infrastructure Question",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd1Z3VjJtRm9JUXRFLVJFeFJtOGtya3R4RjdjRHpuT09rWkFwcHFIT2xmeldBVFVZTEZ3UEcyaVMxaTB2eWRDUU9NUlBIOWpVZTlrVU1zd2kzV0t2cjhxcUg3TjdyWjBjNXdtelBCR0ZLaW55VEFVVlpiWlZKR0R0U0JLTTQ2ZmpQSXR4WTNRRHNHcEEwXzZz?oc=5",
-      "date": "2026-11-02",
-      "source": "The Kenyan Wallstreet",
-      "summary": "Data Protection in Kenya is Becoming an Infrastructure Question  The Kenyan Wallstreet",
-      "jurisdiction": "ke",
-      "region": "EMEA"
     },
     {
       "title": "NPC probes data breach",
