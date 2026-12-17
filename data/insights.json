@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:34:29+00:00",
+  "generated_at": "2026-12-17T08:35:49+00:00",
   "total_jurisdictions": 26,
   "status_by_region": {
     "EMEA": {
@@ -204,30 +204,30 @@
     "breach_notification": 23
   },
   "news_activity_by_jurisdiction": {
+    "tw": 8,
+    "nz": 8,
+    "my": 6,
     "eu": 24,
+    "in": 8,
+    "jp": 3,
     "sg": 8,
     "hk": 8,
-    "tw": 7,
-    "my": 5,
-    "in": 8,
-    "kr": 7,
-    "nz": 8,
-    "il": 6,
-    "gh": 7,
     "au": 8,
-    "tr": 3,
+    "id": 5,
+    "vn": 2,
+    "ch": 3,
+    "qa": 2,
+    "kr": 8,
+    "il": 7,
+    "tr": 1,
     "ke": 8,
     "za": 8,
     "ph": 8,
     "uk": 8,
-    "ch": 2,
-    "jp": 3,
     "ae": 4,
-    "id": 4,
+    "gh": 8,
     "ng": 7,
-    "cn": 5,
-    "qa": 1,
-    "vn": 1
+    "cn": 5
   },
   "recent_developments": [
     {
